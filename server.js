@@ -22,7 +22,7 @@ app.get("/", (req, res) => {
     .filter(f => f !== req.hidden);
 
   res.send(`
-    <h1>Pliki w /www</h1>
+    <h1>Moje pliki</h1>
     <ul>
       ${files.map(f => `<li><a href="/${f}" target="_blank">${f}</a></li>`).join("")}
     </ul>
